@@ -39,7 +39,7 @@ Update `pom.xml` to include the following plugins:
     <artifactId>site-maven-plugin</artifactId>
     <version>0.12</version>
     <configuration>
-        <message>Publish ${project.groupId}:${project.artifactId}:${project.version}</message>
+        <message>Deploy ${project.groupId}:${project.artifactId}:${project.version}</message>
         <noJekyll>true</noJekyll>
         <outputDirectory>${project.build.directory}/repo</outputDirectory>
         <includes>
@@ -68,4 +68,15 @@ $ mvn \
     --batch-mode \
     --update-snapshots \
     deploy
+```
+
+= Publish Maven Artifacts =
+
+```
+$ curl \
+    -X POST \
+    -H "Authorization: token $REPO_TOKEN" \
+    -H "Accept: application/vnd.github.everest-preview+json" \
+    -d '{"event_type": "publish"}' \
+    https://api.github.com/repos/dogtagpki/repo/dispatches
 ```
