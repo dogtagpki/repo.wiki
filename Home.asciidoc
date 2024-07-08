@@ -1,6 +1,30 @@
-= Deploying Maven Artifacts =
+= Creating Repository  Token =
 
-To deploy Maven artifacts into this repository, add the following plugins into the project's `pom.xml`:
+Create a classic token with the following scopes:
+
+* repo
+** public_repo
+* user
+** user:email
+
+= Configuring Secret =
+
+Store the token into a secret called `REPO_TOKEN` in the project.
+
+= Configuring settings.xml =
+
+Update `settings.xml` to use the `REPO_TOKEN`:
+
+```
+$ xmlstarlet edit \
+    --inplace \
+    -u "/_:settings/_:servers/_:server/_:password" -v "$REPO_TOKEN" \
+    ~/.m2/settings.xml
+```
+
+= Configuring pom.xml =
+
+Update `pom.xml` to include the following plugins:
 
 ```
 <plugin>
@@ -35,4 +59,13 @@ To deploy Maven artifacts into this repository, add the following plugins into t
         </execution>
     </executions>
 </plugin>
+```
+
+= Deploying Maven Artifacts =
+
+```
+$ mvn \
+    --batch-mode \
+    --update-snapshots \
+    deploy
 ```
