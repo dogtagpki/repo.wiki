@@ -1,8 +1,6 @@
 = Overview =
 
-This repository stores the artifacts from PKI projects.
-
-The Maven artifacts are stored in the link:https://github.com/dogtagpki/repo/tree/maven[maven] branch.
+This repository stores artifacts from PKI projects. Maven artifacts are stored in the link:https://github.com/dogtagpki/repo/tree/maven[maven] branch.
 
 = Usage =
 
