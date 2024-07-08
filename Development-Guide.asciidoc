@@ -1,6 +1,6 @@
 = Creating Repository  Token =
 
-Create a classic token with the following properties:
+Create a link:https://github.com/settings/tokens/new[classic token] with the following properties:
 
 * *Expiration:* No expiration
 * *Scopes:*
@@ -72,7 +72,7 @@ $ mvn \
     deploy
 ```
 
-= Publish Maven Artifacts =
+= Publish Maven Artifacts (Not Yet Implemented) =
 
 ```
 $ curl \
