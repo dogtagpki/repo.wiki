@@ -1,6 +1,8 @@
 = Overview =
 
-This repository contains Maven artifacts for PKI projects.
+This repository stores the artifacts from PKI projects.
+
+The Maven artifacts are stored in the link:https://github.com/dogtagpki/repo/tree/maven[maven] branch.
 
 = Usage =
 
