@@ -45,7 +45,7 @@ Update `pom.xml` to include the following plugins:
         <includes>
             <include>**/*</include>
         </includes>
-        <repositoryOwner>OWNER</repositoryOwner>
+        <repositoryOwner>dogtagpki</repositoryOwner>
         <repositoryName>repo</repositoryName>
         <branch>refs/heads/maven</branch>
         <merge>true</merge>
@@ -78,5 +78,5 @@ $ curl \
     -H "Authorization: token $REPO_TOKEN" \
     -H "Accept: application/vnd.github.everest-preview+json" \
     -d '{"event_type": "publish"}' \
-    https://api.github.com/repos/OWNER/repo/dispatches
+    https://api.github.com/repos/dogtagpki/repo/dispatches
 ```
