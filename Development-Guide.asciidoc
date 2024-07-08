@@ -1,11 +1,13 @@
 = Creating Repository  Token =
 
-Create a classic token with the following scopes:
+Create a classic token with the following properties:
 
-* repo
-** public_repo
-* user
-** user:email
+* *Expiration:* No expiration
+* *Scopes:*
+** *repo*
+*** public_repo
+** *user*
+*** user:email
 
 = Configuring Secret =
 
