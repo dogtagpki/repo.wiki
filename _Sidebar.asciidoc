@@ -1,2 +1,2 @@
-* link:User-Guide[User-Guide]
-* link:Development-Guide[Development-Guide]
+* link:User-Guide[User Guide]
+* link:Development-Guide[Development Guide]
