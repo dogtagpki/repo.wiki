@@ -26,7 +26,7 @@ $ xmlstarlet edit \
 
 = Configuring pom.xml =
 
-Update `pom.xml` to include the following plugins:
+Update `pom.xml` to deploy the artifacts into the link:https://github.com/dogtagpki/repo/tree/maven[maven] branch:
 
 ```
 <plugin>
@@ -64,6 +64,8 @@ Update `pom.xml` to include the following plugins:
 ```
 
 = Deploying Maven Artifacts =
+
+To deploy the artifacts:
 
 ```
 $ mvn \
