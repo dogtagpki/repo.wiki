@@ -9,14 +9,12 @@ The Maven artifacts are stored in the link:https://github.com/dogtagpki/repo/tre
 To use the repository, add the repository into the `pom.xml`:
 
 ```
-<repositories>
-    <repository>
-        <id>dogtagpki</id>
-        <url>https://raw.githubusercontent.com/dogtagpki/repo/maven</url>
-        <snapshots>
-            <enabled>true</enabled>
-            <updatePolicy>always</updatePolicy>
-        </snapshots>
-    </repository>
-</repositories>
+<repository>
+    <id>dogtagpki</id>
+    <url>https://raw.githubusercontent.com/dogtagpki/repo/maven</url>
+    <snapshots>
+        <enabled>true</enabled>
+        <updatePolicy>always</updatePolicy>
+    </snapshots>
+</repository>
 ```
