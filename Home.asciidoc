@@ -10,7 +10,7 @@ To use the repository, add the following repository into the `pom.xml`:
 <repositories>
     <repository>
         <id>dogtagpki</id>
-        <url>https://repo.devel.dogtagpki.org/maven</url>
+        <url>https://raw.githubusercontent.com/dogtagpki/repo/maven</url>
         <snapshots>
             <enabled>true</enabled>
             <updatePolicy>always</updatePolicy>
