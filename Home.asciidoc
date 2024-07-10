@@ -19,6 +19,6 @@ To use the repository, add the repository into the `pom.xml`:
 
 = See Also =
 
-* link:https://github.com/dogtagpki/jss/wiki/Maven[JSS Maven]
-* link:https://github.com/dogtagpki/ldap-sdk/wiki/Maven[LDAP SDK Maven]
+* link:https://github.com/dogtagpki/jss/wiki/Maven-Repository[JSS Maven Repository]
+* link:https://github.com/dogtagpki/ldap-sdk/wiki/Maven-Repository[LDAP SDK Maven Repository]
 
