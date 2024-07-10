@@ -17,22 +17,8 @@ To use the repository, add the repository into the `pom.xml`:
 </repository>
 ```
 
-To use JSS, add the following dependency:
+= See Also =
 
-```
-<dependency>
-    <groupId>org.dogtagpki.jss</groupId>
-    <artifactId>jss-base</artifactId>
-    <version>5.6.0-SNAPSHOT</version>
-</dependency>
-```
+* link:https://github.com/dogtagpki/jss/wiki/Maven[JSS Maven]
+* link:https://github.com/dogtagpki/ldap-sdk/wiki/Maven[LDAP SDK Maven]
 
-To use LDAP SDK, add the following dependency:
-
-```
-<dependency>
-    <groupId>org.dogtagpki.ldap-sdk</groupId>
-    <artifactId>ldapjdk</artifactId>
-    <version>5.6.0-SNAPSHOT</version>
-</dependency>
-```
